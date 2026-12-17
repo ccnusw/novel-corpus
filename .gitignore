@@ -1,0 +1,5 @@
+语料库.csv
+*.sqlite
+*.tmp
+__pycache__
+.DS_Store
